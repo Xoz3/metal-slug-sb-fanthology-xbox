@@ -20,3 +20,6 @@ Port no oficial a Xbox del fan game de PC **Metal Slug SB Fanthology**. El port 
 - **Port para Xbox:** Xoz3.
 
 La descarga incluye el juego compilado. No se publican archivos decompilados.
+
+<img width="910" height="483" alt="image" src="https://github.com/user-attachments/assets/07132da8-c355-4c28-93bd-9cfa793d1159" />
+
