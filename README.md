@@ -1,5 +1,8 @@
 # Metal Slug SB Fanthology para Xbox (Dev Mode)
 
+<img width="310" height="310" alt="LargeLogo" src="https://github.com/user-attachments/assets/89538263-c6d0-40cd-9341-354c22cfbf71" />
+
+
 Port no oficial a Xbox del fan game de PC **Metal Slug SB Fanthology**. El port conserva el contenido del juego original, sin niveles nuevos, y admite hasta cuatro jugadores.
 
 ## Compatibilidad
